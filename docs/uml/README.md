@@ -2,4 +2,4 @@
 
 ## Use Case Diagram
 
-![MediBook Use Case Diagram](./UseCase_MediBook.svg)
+![MediBook Use Case Diagram](./UseCase_MediBook.drawio.svg)
